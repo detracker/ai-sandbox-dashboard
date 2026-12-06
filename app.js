@@ -49,6 +49,9 @@ const CHAINS = {
   4663: { name: 'Robinhood Chain', icon: 'img/chains/4663.png', explorer: 'https://robinhoodchain.blockscout.com/address/' },
   8453: { name: 'Base', icon: 'img/chains/8453.svg', explorer: 'https://basescan.org/address/' },
   42161: { name: 'Arbitrum One', icon: 'img/chains/42161.png', explorer: 'https://arbiscan.io/address/' },
+  43114: { name: 'Avalanche', icon: 'img/chains/43114.svg', explorer: 'https://snowtrace.io/address/' },
+  143: { name: 'Monad', icon: 'img/chains/143.svg', explorer: 'https://monadscan.com/address/' },
+  1399811149: { name: 'Solana', icon: 'img/chains/1399811149.svg', explorer: 'https://solscan.io/account/' },
 };
 const chainOf = (item) => (item.chain_id === undefined ? 1 : item.chain_id);
 const chainName = (id) => CHAINS[id]?.name || (id ? `chain ${id}` : 'unknown network');
